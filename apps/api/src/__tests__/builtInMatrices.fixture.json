@@ -1,0 +1,231 @@
+{
+ "Admin": {
+  "raw-materials": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate",
+   "canAdjustStock"
+  ],
+  "rm-receipts": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canApprove",
+   "canCancel"
+  ],
+  "suppliers": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate"
+  ],
+  "grades": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate"
+  ],
+  "recipes": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate",
+   "canActivateRecipe"
+  ],
+  "customers": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate"
+  ],
+  "enquiries": [
+   "canView",
+   "canCreate",
+   "canEdit"
+  ],
+  "sales-orders": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canCancel",
+   "canClose",
+   "canCreateBatch",
+   "canCreateDispatch"
+  ],
+  "batches": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canIssueMaterial",
+   "canRecordProduction",
+   "canEnterTrialResult",
+   "canCancel"
+  ],
+  "grade-stock": [
+   "canView",
+   "canRecordWaste",
+   "canAdjustStock",
+   "canCancelWaste"
+  ],
+  "dispatches": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDispatch",
+   "canCancel"
+  ]
+ },
+ "Purchase / Store User": {
+  "raw-materials": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate",
+   "canAdjustStock"
+  ],
+  "rm-receipts": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canApprove",
+   "canCancel"
+  ],
+  "suppliers": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate"
+  ],
+  "grades": [
+   "canView"
+  ],
+  "recipes": [
+   "canView"
+  ],
+  "customers": [],
+  "enquiries": [],
+  "sales-orders": [],
+  "batches": [
+   "canView",
+   "canIssueMaterial"
+  ],
+  "grade-stock": [
+   "canView"
+  ],
+  "dispatches": []
+ },
+ "Production Manager": {
+  "raw-materials": [
+   "canView"
+  ],
+  "rm-receipts": [
+   "canView"
+  ],
+  "suppliers": [
+   "canView"
+  ],
+  "grades": [
+   "canView"
+  ],
+  "recipes": [
+   "canView",
+   "canCreate",
+   "canEdit"
+  ],
+  "customers": [
+   "canView"
+  ],
+  "enquiries": [
+   "canView"
+  ],
+  "sales-orders": [
+   "canView",
+   "canCreateBatch"
+  ],
+  "batches": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canIssueMaterial",
+   "canRecordProduction",
+   "canEnterTrialResult",
+   "canCancel"
+  ],
+  "grade-stock": [
+   "canView",
+   "canRecordWaste"
+  ],
+  "dispatches": [
+   "canView"
+  ]
+ },
+ "Sales User": {
+  "raw-materials": [
+   "canView"
+  ],
+  "rm-receipts": [],
+  "suppliers": [],
+  "grades": [
+   "canView"
+  ],
+  "recipes": [],
+  "customers": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDeactivate"
+  ],
+  "enquiries": [
+   "canView",
+   "canCreate",
+   "canEdit"
+  ],
+  "sales-orders": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canCancel",
+   "canClose"
+  ],
+  "batches": [
+   "canView"
+  ],
+  "grade-stock": [
+   "canView"
+  ],
+  "dispatches": [
+   "canView"
+  ]
+ },
+ "Dispatch Team": {
+  "raw-materials": [],
+  "rm-receipts": [],
+  "suppliers": [],
+  "grades": [
+   "canView"
+  ],
+  "recipes": [],
+  "customers": [
+   "canView"
+  ],
+  "enquiries": [],
+  "sales-orders": [
+   "canView",
+   "canCreateDispatch"
+  ],
+  "batches": [
+   "canView"
+  ],
+  "grade-stock": [
+   "canView"
+  ],
+  "dispatches": [
+   "canView",
+   "canCreate",
+   "canEdit",
+   "canDispatch",
+   "canCancel"
+  ]
+ }
+}
