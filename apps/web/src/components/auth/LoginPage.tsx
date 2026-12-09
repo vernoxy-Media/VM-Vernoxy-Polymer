@@ -76,7 +76,7 @@ export const LoginPage: React.FC = () => {
           <div className="relative pt-6">
             <img
               src="/logo.png"
-              alt="Jay Polymer & Machinery"
+              alt="Vernoxy Polymers"
               className="h-14 xl:h-16 w-auto object-contain mix-blend-multiply"
               onError={(e) => {
                 e.currentTarget.style.display = 'none';
@@ -108,7 +108,7 @@ export const LoginPage: React.FC = () => {
           <div className="lg:hidden mb-8 flex justify-center">
             <img
               src="/logo.png"
-              alt="Jay Polymer & Machinery"
+              alt="Vernoxy Polymers"
               className="h-12 w-auto object-contain mix-blend-multiply"
               onError={(e) => {
                 e.currentTarget.style.display = 'none';
@@ -121,7 +121,7 @@ export const LoginPage: React.FC = () => {
               Sign In
             </h2>
             <p className="text-sm text-slate-500 mt-2">
-              Access your Jay Polymers ERP
+              Access your Vernoxy Polymers ERP
             </p>
           </div>
 

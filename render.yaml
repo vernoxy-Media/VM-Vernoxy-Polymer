@@ -1,7 +1,7 @@
-# Render blueprint for the Jay Polymers API server
+# Render blueprint for the Vernoxy Polymers API server
 services:
   - type: web
-    name: jaypolymers-api
+    name: vernoxy-polymers-api
     runtime: node
     rootDir: apps/api
     plan: free

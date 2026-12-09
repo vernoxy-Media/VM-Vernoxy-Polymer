@@ -252,7 +252,7 @@ export const DispatchDetailModal: React.FC<DispatchDetailModalProps> = ({
     <table class="header-table">
       <tr>
         <td style="vertical-align:top;">
-          <h1 class="company-title">Jay Polymers &amp; Machinery</h1>
+          <h1 class="company-title">Vernoxy Polymers</h1>
           <div class="company-sub">Manufacturers of Premium Quality Polymer Grades &amp; Compounds</div>
           <div class="company-sub" style="color:#64748b;">Factory &amp; Regd. Office: Plot No. 42-A, GIDC Industrial Estate, Gujarat, India</div>
         </td>

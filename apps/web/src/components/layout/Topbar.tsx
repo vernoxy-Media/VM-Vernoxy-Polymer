@@ -62,12 +62,12 @@ export const Topbar: React.FC<TopbarProps> = ({
 
           <img
             src="/logo.png"
-            alt="Jay Polymer & Machinery"
+            alt="Vernoxy Polymers"
             className={`h-7 w-auto object-contain ${isSidebarOpen ? 'block md:hidden' : 'block'}`}
           />
 
           <span className="hidden lg:inline text-lg font-normal text-slate-700 tracking-tight whitespace-nowrap">
-            Jay Polymers <span className="font-semibold text-slate-900">Operations Hub</span>
+            Vernoxy Polymers <span className="font-semibold text-slate-900">Operations Hub</span>
           </span>
         </div>
 

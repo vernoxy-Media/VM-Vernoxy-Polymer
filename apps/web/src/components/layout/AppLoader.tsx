@@ -37,7 +37,7 @@ export const AppLoader: React.FC = () => {
       <div className="relative w-full max-w-xl flex flex-col items-center text-center">
         <img
           src="/logo.png"
-          alt="Jay Polymer & Machinery"
+          alt="Vernoxy Polymers"
           className="h-14 sm:h-16 w-auto object-contain mix-blend-multiply"
           onError={(e) => {
             e.currentTarget.style.display = 'none';
@@ -47,7 +47,7 @@ export const AppLoader: React.FC = () => {
         <img src="/pellets-hero.png" alt="" aria-hidden="true" draggable={false} className="mt-10 w-full max-w-lg h-auto [filter:drop-shadow(0_2px_4px_rgb(15_23_42/0.08))]" />
 
         <p className="mt-8 text-2xl sm:text-3xl font-semibold text-slate-900 tracking-tight">
-          Loading Jay Polymers ERP...
+          Loading Vernoxy Polymers ERP...
         </p>
 
         <div className="mt-6 w-full flex items-center gap-4">

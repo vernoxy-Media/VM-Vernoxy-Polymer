@@ -170,7 +170,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         <div className="flex items-center gap-2.5 min-w-0">
           <img
             src="/logo.png"
-            alt="Jay Polymer & Machinery"
+            alt="Vernoxy Polymers"
             className="h-11 w-auto max-w-[170px] object-contain block"
           />
           <span className="px-1.5 py-0.5 rounded-md bg-slate-100 text-[11px] font-medium text-slate-500">v1.0</span>
