@@ -273,7 +273,7 @@ export const GradeListView: React.FC<GradeListViewProps> = ({ onNavigateToRecipe
     <div className="space-y-5">
       <PageHeader
         title="Grade Management"
-        description="Catalog of finished polymer product grades manufactured by Jay Polymers. Each grade links to an authorized formulation recipe."
+        description="Catalog of finished polymer product grades manufactured by Vernoxy Polymers. Each grade links to an authorized formulation recipe."
         breadcrumbs={[{ label: 'Products' }, { label: 'Grades Catalog', active: true }]}
         actions={
           permissions.canCreate && (

@@ -148,7 +148,7 @@ export const LoginPage: React.FC = () => {
                     setEmail(e.target.value);
                     if (fieldErrors.email) setFieldErrors((prev) => ({ ...prev, email: undefined }));
                   }}
-                  placeholder="e.g. admin@jaypolymers.com"
+                  placeholder="e.g. admin@vernoxypolymers.com"
                   autoFocus
                   className={`${inputClass(fieldErrors.email)} pr-4`}
                 />

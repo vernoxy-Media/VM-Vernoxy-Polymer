@@ -333,7 +333,7 @@ export const SupplierDrawer: React.FC<SupplierDrawerProps> = ({
       subtitle={
         isEditing
           ? 'Modify supplier company and contact details. Supplier Code is immutable.'
-          : 'Register a raw material supplier in Jay Polymers ERP. Fill in vendor profile.'
+          : 'Register a raw material supplier in Vernoxy Polymers ERP. Fill in vendor profile.'
       }
       maxWidth="3xl"
     >

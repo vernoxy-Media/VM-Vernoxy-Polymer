@@ -143,7 +143,7 @@ export const Topbar: React.FC<TopbarProps> = ({
                       logout();
                     }}
                     className="w-full flex items-center gap-2.5 px-3.5 py-2 text-sm text-rose-700 hover:bg-rose-50 cursor-pointer"
-                    title="Sign out of Jay Polymers ERP"
+                    title="Sign out of Vernoxy Polymers ERP"
                   >
                     <LogOut className="w-4 h-4" />
                     Sign Out
